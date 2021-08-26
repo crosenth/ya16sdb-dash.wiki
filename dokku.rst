@@ -1,5 +1,5 @@
-dokku on local Vagrant instance
-===============================
+Vagrant
+=======
 
 before starting
 ---------------
