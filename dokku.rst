@@ -89,3 +89,14 @@ Let's Encrypt plugin
 --------------------
 
 https://github.com/dokku/dokku-letsencrypt
+
+troubleshooting dokku
+---------------------
+
+Within the dokku container, the application is served using
+``gunicorn``. Confirm that the configuration in ``Procfile`` for
+running ``gunicorn`` is working as expected like this::
+
+  exec $(sed 's/web: //' Procfile)
+
+This time the application is served at ``http://127.0.0.1:8000``
