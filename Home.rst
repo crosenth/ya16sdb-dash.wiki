@@ -1,7 +1,7 @@
 Authors: 
 `Noah Hoffman <https://github.com/nhoffman/>`_,
-`Chris Rosenthal <https://github.com/crosenth/>`_, 
-`Nik Krumm <(https://github.com/nkrumm/>`_
+`Chris Rosenthal <https://github.com/crosenth/>`_,
+`Nik Krumm <https://github.com/nkrumm/>`_
 
 Web Site: https://ya16sdb.labmed.uw.edu/
 
