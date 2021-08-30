@@ -3,9 +3,8 @@ Authors:
 `Chris Rosenthal <https://github.com/crosenth/>`_,
 `Nik Krumm <https://github.com/nkrumm/>`_
 
-Web Site: https://ya16sdb.labmed.uw.edu/
-
-Github: https://github.com/crosenth/ya16sdb-dash
+`Web Site: <https://ya16sdb.labmed.uw.edu/>`_
+`Github: <https://github.com/crosenth/ya16sdb-dash/>`_
 
 
 .. image:: screenshot.png
