@@ -1,8 +1,9 @@
+Authors: [Noah Hoffman](https://github.com/nhoffman/), [Chris Rosenthal](https://github.com/crosenth/), [Nik Krumm](https://github.com/nkrumm/)
+
 Web Site: https://ya16sdb.labmed.uw.edu/
 
 Github: https://github.com/crosenth/ya16sdb-dash
 
-Authors: Noah Hoffman, Chris Rosenthal, Nik Krumm
 
 .. image:: screenshot.png
 
